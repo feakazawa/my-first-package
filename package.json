@@ -1,0 +1,13 @@
+{
+  "name": "@feakazawa/the-best-calculator",
+  "version": "1.2.0",
+  "description": "This is the best calculator out there. Can handle crazy calculations",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Fernanda Akazawa",
+  "license": "ISC",
+  "type": "commonjs"
+}
