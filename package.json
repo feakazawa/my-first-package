@@ -11,7 +11,10 @@
     "url": "https://github.com/feakazawa/my-first-package"
   },
   "homepage": "https://thebestcalculator.com",
-  "keywords": [],
+  "keywords": [
+    "fernanda calculator",
+    "best calculator"
+  ],
   "author": "Fernanda Akazawa",
   "license": "ISC",
   "type": "commonjs"
