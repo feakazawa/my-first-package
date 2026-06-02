@@ -1,6 +1,6 @@
 {
   "name": "@feakazawa/the-best-calculator",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "This is the best calculator out there. Can handle crazy calculations",
   "main": "index.js",
   "scripts": {
